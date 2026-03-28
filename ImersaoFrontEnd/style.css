@@ -1,0 +1,133 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    background-image: linear-gradient(60deg,rgba(0, 0, 0, 1) 85%, rgba(254, 223, 0, 1) 90%, rgba(0, 39, 118, 1) 95%, rgba(0, 155, 58, 1) 100%);
+    color: #fff;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body.light-mode {
+    background-image: linear-gradient(60deg,rgba(255, 255, 255, 1) 85%, rgba(254, 223, 0, 1) 90%, rgba(0, 39, 118, 1) 95%, rgba(0, 155, 58, 1) 100%);
+    color: #333;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+main {
+    text-align: center;
+    max-width: 800px;
+    width: 100%;
+}
+
+h1 {
+    font-size: 3.5rem;
+    font-weight: 500;
+    margin-bottom: 2rem;
+}
+
+.profiles {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    list-style: none;
+    flex-wrap: wrap;
+}
+
+.profile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.theme-toggle {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background: none;
+    border: none;
+    font-size: 2rem;
+    cursor: pointer;
+    z-index: 10;
+}
+
+.profile:hover {
+    transform: scale(1.1);
+}
+
+.profile img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid transparent;
+    transition: border-color 0.3s ease;
+}
+
+.profile:hover img {
+    border: 3px solid transparent;
+    border-top: #FEDD00 solid 3px;
+    border-bottom:#FEDD00 solid 3px;
+    border-left: #009739 solid 3px;
+    border-right: #009739 solid 3px;
+}
+
+.profile p {
+    color: gray;
+    margin-top: 0.5rem;
+    font-size: 1.2rem;
+    font-weight: 400;
+}
+
+.profile a {
+    text-decoration: none;
+}
+
+.profile:hover p {
+    color: #fff;
+}
+
+body.light-mode .profile:hover p {
+    color: #000;
+}
+
+.add-icon {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 4rem;
+    color: #fff;
+    border: 3px solid transparent;
+    transition: border-color 0.3s ease;
+}
+
+.profile:hover .add-icon {
+    border: 3px solid transparent;
+    border-top: #FEDD00 solid 3px;
+    border-bottom: #FEDD00 solid 3px;
+    border-left: #009739 solid 3px;
+    border-right: #009739 solid 3px;
+}
+
+body.light-mode .add-icon {
+    background-color: rgba(0, 0, 0, 0.1);
+    color: #333;
+}
